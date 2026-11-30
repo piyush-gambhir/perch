@@ -19,10 +19,10 @@ jobs:
         persist-credentials: false
     - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
       with:
-        version: 12.15.0
+        version: 12.23.0
     - uses: actions/setup-node@v7
       with:
-        node-version: 26.12.1
+        node-version: 26.13.1
         cache: pnpm
     - run: pnpm install --frozen-lockfile
     - name: Verify version tag
