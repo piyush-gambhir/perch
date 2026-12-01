@@ -1,10 +1,8 @@
 import { existsSync, readFileSync } from 'fs';
 import { createRequire } from 'module';
-import { dirname, join } from 'path';
-import { fileURLToPath } from 'url';
+import { join } from 'path';
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const ICON_DIR = join(__dirname, '..', 'public', 'icon');
+const ICON_DIR = join(import.meta.dirname, '..', 'public', 'icon');
 const SOURCE_SVG = join(ICON_DIR, 'icon.svg');
 const requireFrom = createRequire(import.meta.url);
 
