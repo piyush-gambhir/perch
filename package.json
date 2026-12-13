@@ -26,6 +26,7 @@
     "typecheck": "node node_modules/typescript7/bin/tsc --noEmit",
     "zip": "pnpm run generate:icons && wxt zip",
     "zip:firefox": "pnpm run generate:icons && wxt zip -b firefox",
+    "release": "node scripts/release.mjs",
     "test:security": "node --test scripts/security/verify-node-forge-security.cjs"
   },
   "dependencies": {

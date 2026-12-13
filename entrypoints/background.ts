@@ -62,6 +62,9 @@ async function checkLocalBuild(): Promise<void> {
 }
 
 function enableLocalBuildReload(): void {
+  // Store-installed extensions carry an update_url; skip local-build polling there
+  // so service worker startups do not trigger a 404 fetch for /local-build.json.
+  if ('update_url' in browser.runtime.getManifest()) return;
 
   void checkLocalBuild().then(() => {
     if (localBuildId) setInterval(checkLocalBuild, 2_000);
