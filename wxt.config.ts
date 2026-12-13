@@ -15,9 +15,9 @@ export default defineConfig({
     },
   },
   manifest: {
-    name: 'Perch',
+    name: 'Perch: Tab Dashboard & New Tab',
     description:
-      'A calm home for your tabs. New tab page that groups your open tabs by domain and lets you close them with style.',
+      'A calm new tab for everything you have open. Group tabs by site, stash and restore sessions, find any tab with ⌘K, and undo closes.',
 
 
 

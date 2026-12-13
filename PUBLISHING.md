@@ -1,7 +1,6 @@
 # Publishing Perch
 
-Perch ships to the Chrome Web Store as an **Unlisted** item: anyone with the link can
-install it, and it does not appear in store search. After the first submission, tagged
+Perch ships to the Chrome Web Store as a **Public** item. After the first submission, tagged
 releases are published by GitHub Actions (`.github/workflows/publish.yml`).
 
 ---
@@ -26,7 +25,7 @@ store listing and privacy tabs to be filled in by hand before the first publish.
    choose **Add new item** and upload `.output/perch-extension-<version>-chrome.zip`.
 2. Fill the listing, privacy and distribution tabs from [`store/LISTING.md`](store/LISTING.md).
    The privacy policy URL is this repository's [`PRIVACY.md`](PRIVACY.md).
-3. Set **Visibility → Unlisted** and submit for review.
+3. Set **Visibility → Public** and submit for review.
 4. Copy the item ID from the dashboard URL and set it as the repository variable
    `CHROME_EXTENSION_ID`.
 
@@ -52,8 +51,12 @@ with **dry-run** ticked.
 
 ## Shipping an update
 
-1. Bump `"version"` in `package.json` (the manifest takes its version from there). Every
-   submission needs a higher version than the last.
-2. Commit, then push a matching tag: `git tag v<version> && git push origin v<version>`.
-3. The workflow typechecks, tests, zips, and submits the package for review. It goes live
-   for users once Google's review clears; check the dashboard for the result.
+From a clean `main` checkout, run:
+
+```bash
+pnpm release patch
+# or: pnpm release minor -m "Short summary"
+# or: pnpm release patch --no-push
+```
+
+`scripts/release.mjs` runs security checks and tests, bumps `package.json`, builds and pre-flight checks the Chrome ZIP via `scripts/verify-cws-zip.mjs`, commits, tags `v<version>`, and pushes `main` with tags. GitHub Actions (`.github/workflows/publish.yml`) then validates, checks current CWS status, and submits the package for review via Chrome Web Store API v2.

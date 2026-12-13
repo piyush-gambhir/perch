@@ -36,10 +36,6 @@ jobs:
       env:
         RELEASE_NOTES: 'Versioned extension ZIP for manual installation. Chrome Web Store publication is separate and requires
           configured publisher identities. Firefox runtime verification is not claimed.
-
-
-          Made by gpt-6 in Codex
-
           '
       run: printf '%s' "$RELEASE_NOTES" > release-notes.txt
     - name: Publish GitHub release

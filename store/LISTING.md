@@ -4,7 +4,7 @@ Copy for the [Chrome Web Store developer dashboard](https://chrome.google.com/we
 This file is the source for the next submission, not a record of what the dashboard holds.
 Check it against the built manifest and [PRIVACY.md](../PRIVACY.md) before you paste.
 
-- **Visibility:** Unlisted
+- **Visibility:** Public
 - **Package:** `.output/perch-extension-<version>-chrome.zip` from `pnpm zip`
 - **Privacy policy URL:** https://github.com/piyush-gambhir/perch/blob/main/PRIVACY.md
 
@@ -127,6 +127,6 @@ Store icon: `public/icon/128.png` (also in the package).
 4. [ ] Upload the screenshots and promo tile.
 5. [ ] Privacy tab: single purpose, permission justifications, "No" to remote code, Web history
        ticked, certifications, and the privacy policy URL.
-6. [ ] Distribution: Unlisted, all regions.
+6. [ ] Distribution: Public, all regions.
 7. [ ] Submit for review, then set the repository variable `CHROME_EXTENSION_ID` to the new item's
        ID so tagged releases publish from CI (see [PUBLISHING.md](../PUBLISHING.md)).
