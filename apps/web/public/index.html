@@ -16,36 +16,25 @@
       <div class="wrap">
         <nav aria-label="Main">
           <a href="#top" class="brand"
-            ><svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <rect width="18" height="18" x="3" y="3" rx="2" />
-              <path d="M3 9h18" />
-              <path d="M9 21V9" /></svg
-            >Perch</a
+            ><img
+              class="mark"
+              src="brands/product.png"
+              alt=""
+              width="24"
+              height="24"
+            />Perch</a
           >
           <a href="#examples">Examples</a><a href="#setup">Setup</a>
           <a href="https://github.com/piyush-gambhir/perch#readme">Docs</a
           ><a href="https://github.com/piyush-gambhir/perch"
-            >GitHub
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M7 7h10v10" />
-              <path d="M7 17 17 7" /></svg
-          ></a>
+            ><img
+              class="mark"
+              src="brands/github.png"
+              alt=""
+              width="24"
+              height="24"
+            />GitHub</a
+          >
         </nav>
         <div class="pitch">
           <div>
@@ -61,9 +50,8 @@
               >
                 <path d="m18 16 4-4-4-4" />
                 <path d="m6 8-4 4 4 4" />
-                <path d="m14.5 4-5 16" />
-              </svg>
-              Open source</small
+                <path d="m14.5 4-5 16" /></svg
+              >Browser extension · Open source</small
             >
             <h1>Give your tabs a place to land</h1>
             <p>
@@ -72,7 +60,7 @@
             </p>
             <div class="actions">
               <a class="action" href="#setup"
-                >Get started
+                >Install guide
                 <svg
                   aria-hidden="true"
                   viewBox="0 0 24 24"
@@ -101,29 +89,88 @@
               ></a>
             </div>
           </div>
-          <div class="art">
-            <img src="preview.png" alt="Perch in Chrome" />
-            <div class="badge">
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M20 6 9 17l-5-5" /></svg
-              >New tab
+          <div
+            role="group"
+            class="showcase photo"
+            aria-label="Interactive preview"
+          >
+            <div class="surface">
+              <div class="chrome">
+                <img
+                  class="mark"
+                  src="brands/product.png"
+                  alt=""
+                  width="24"
+                  height="24"
+                /><strong>Perch</strong><small>Product tour</small>
+              </div>
+              <div class="stage" aria-live="polite">
+                <div class="scene">
+                  <button class="zoom" aria-label="Enlarge screenshot">
+                    <img
+                      class="capture"
+                      width="1280"
+                      height="800"
+                      src="preview.png"
+                      alt="New tab. Browse open pages by domain."
+                    />
+                  </button>
+                </div>
+                <div class="scene" hidden>
+                  <button class="zoom" aria-label="Enlarge screenshot">
+                    <img
+                      class="capture"
+                      width="1280"
+                      height="800"
+                      src="overview.png"
+                      alt="Command palette. Find a page across saved and open tabs."
+                    />
+                  </button>
+                </div>
+              </div>
+              <div class="switch" role="group" aria-label="Preview options">
+                <button aria-pressed="true">New tab</button
+                ><button aria-pressed="false">Search</button>
+              </div>
             </div>
           </div>
         </div>
       </div>
+      <div class="partners">
+        <span
+          ><img
+            class="mark"
+            src="brands/chrome.png"
+            alt=""
+            width="24"
+            height="24"
+          />Chrome</span
+        ><span
+          ><img
+            class="mark"
+            src="brands/firefox.png"
+            alt=""
+            width="24"
+            height="24"
+          />Firefox</span
+        >
+      </div>
     </header>
+    <dialog class="viewer" aria-label="Product screenshot">
+      <button type="button" class="close">Close</button>
+      <div><img alt="" /></div>
+    </dialog>
     <main class="wrap">
+      <div class="story">
+        <h2>Find a tab you closed last week</h2>
+        <p>
+          Stashes and saved pages share one command palette. Search by domain,
+          narrow the results by age, then bring back only the pages you need.
+        </p>
+      </div>
       <section id="examples">
         <div>
-          <h2>How it works</h2>
+          <h2>Walkthrough</h2>
           <div class="choices" role="group" aria-label="Examples">
             <button aria-controls="panel-0" aria-pressed="true">Group</button
             ><button aria-controls="panel-1" aria-pressed="false">Stash</button
@@ -197,23 +244,112 @@
           </button>
         </div>
       </section>
+      <section class="notes">
+        <div>
+          <h2>Common questions</h2>
+          <a href="https://github.com/piyush-gambhir/perch#readme"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 5v16" />
+              <path
+                d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
+              />
+            </svg>
+            Project guide
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+        </div>
+        <div>
+          <details>
+            <summary>
+              How do I narrow a search?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Press / in Perch to open the palette. Try stash: for saved
+              sessions, saved: for individual bookmarks or older:7d for tabs
+              older than a week.
+            </p>
+          </details>
+          <details>
+            <summary>
+              What if I close the wrong group?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Use the recovery timeline. Perch takes snapshots every 15 minutes
+              and before workspace changes. Restoring a snapshot opens only the
+              missing tabs.
+            </p>
+          </details>
+          <details>
+            <summary>
+              How should I update?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Unzip the new release into the same folder and reload the
+              extension. A new folder can give Chrome a different extension
+              identity.
+            </p>
+          </details>
+        </div>
+      </section>
     </main>
     <footer>
       <div class="wrap">
         <a href="#top" class="brand"
-          ><svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <rect width="18" height="18" x="3" y="3" rx="2" />
-            <path d="M3 9h18" />
-            <path d="M9 21V9" /></svg
-          >Perch</a
+          ><img
+            class="mark"
+            src="brands/product.png"
+            alt=""
+            width="24"
+            height="24"
+          />Perch</a
         ><a href="https://github.com/piyush-gambhir/perch#readme"
           >Documentation</a
         ><a href="https://github.com/piyush-gambhir/perch/issues"
@@ -230,6 +366,10 @@
             <path d="M7 7h10v10" />
             <path d="M7 17 17 7" /></svg
         ></a>
+      </div>
+      <div class="credit">
+        Independent project. Product names and logos belong to their respective
+        owners. <a href="brands/sources.md">Logo sources</a>
       </div>
     </footer>
   </body>

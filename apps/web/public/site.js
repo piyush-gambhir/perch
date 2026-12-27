@@ -33,3 +33,30 @@ copy.addEventListener("click", async () => {
     status.textContent = "Copy";
   }, 2100);
 });
+
+const options = document.querySelectorAll(".switch button");
+const scenes = document.querySelectorAll(".scene");
+options.forEach((option, index) =>
+  option.addEventListener("click", () => {
+    options.forEach((item, i) => {
+      item.setAttribute("aria-pressed", String(i === index));
+      scenes[i].hidden = i !== index;
+    });
+  }),
+);
+
+const viewer = document.querySelector(".viewer");
+for (const button of document.querySelectorAll(".zoom")) {
+  button.addEventListener("click", () => {
+    const source = button.querySelector("img");
+    const image = viewer.querySelector("img");
+    image.src = source.src;
+    image.alt = source.alt;
+    viewer.showModal();
+    viewer.querySelector("div").scrollTo(0, 0);
+  });
+}
+viewer.querySelector(".close").addEventListener("click", () => viewer.close());
+viewer.addEventListener("click", (event) => {
+  if (event.target === viewer) viewer.close();
+});
