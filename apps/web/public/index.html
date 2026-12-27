@@ -38,21 +38,6 @@
         </nav>
         <div class="pitch">
           <div>
-            <small
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="m18 16 4-4-4-4" />
-                <path d="m6 8-4 4 4 4" />
-                <path d="m14.5 4-5 16" /></svg
-              >Browser extension · Open source</small
-            >
             <h1>Give your tabs a place to land</h1>
             <p>
               A new tab for Chrome that groups pages by site, saves sets of tabs
@@ -89,53 +74,11 @@
               ></a>
             </div>
           </div>
-          <div
-            role="group"
-            class="showcase photo"
-            aria-label="Interactive preview"
-          >
-            <div class="surface">
-              <div class="chrome">
-                <img
-                  class="mark"
-                  src="brands/product.png"
-                  alt=""
-                  width="24"
-                  height="24"
-                /><strong>Perch</strong><small>Product tour</small>
-              </div>
-              <div class="stage" aria-live="polite">
-                <div class="scene">
-                  <button class="zoom" aria-label="Enlarge screenshot">
-                    <img
-                      class="capture"
-                      width="1280"
-                      height="800"
-                      src="preview.png"
-                      alt="New tab. Browse open pages by domain."
-                    />
-                  </button>
-                </div>
-                <div class="scene" hidden>
-                  <button class="zoom" aria-label="Enlarge screenshot">
-                    <img
-                      class="capture"
-                      width="1280"
-                      height="800"
-                      src="overview.png"
-                      alt="Command palette. Find a page across saved and open tabs."
-                    />
-                  </button>
-                </div>
-              </div>
-              <div class="switch" role="group" aria-label="Preview options">
-                <button aria-pressed="true">New tab</button
-                ><button aria-pressed="false">Search</button>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
+      <a class="print-scene" href="#preview"
+        ><span><strong>Tab groups</strong>Try the preview</span></a
+      >
       <div class="partners">
         <span
           ><img
@@ -161,12 +104,74 @@
       <div><img alt="" /></div>
     </dialog>
     <main class="wrap">
-      <div class="story">
-        <h2>Find a tab you closed last week</h2>
-        <p>
-          Stashes and saved pages share one command palette. Search by domain,
-          narrow the results by age, then bring back only the pages you need.
-        </p>
+      <div id="preview">
+        <div class="story">
+          <small
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m18 16 4-4-4-4" />
+              <path d="m6 8-4 4 4 4" />
+              <path d="m14.5 4-5 16" /></svg
+            >Browser extension · Open source</small
+          >
+          <h2>Find a tab you closed last week</h2>
+          <p>
+            Stashes and saved pages share one command palette. Search by domain,
+            narrow the results by age, then bring back only the pages you need.
+          </p>
+        </div>
+        <div
+          role="group"
+          class="showcase photo"
+          aria-label="Interactive preview"
+        >
+          <div class="surface">
+            <div class="chrome">
+              <img
+                class="mark"
+                src="brands/product.png"
+                alt=""
+                width="24"
+                height="24"
+              /><strong>Perch</strong><small>Product tour</small>
+            </div>
+            <div class="stage" aria-live="polite">
+              <div class="scene">
+                <button class="zoom" aria-label="Enlarge screenshot">
+                  <img
+                    class="capture"
+                    width="1280"
+                    height="800"
+                    src="preview.png"
+                    alt="New tab. Browse open pages by domain."
+                  />
+                </button>
+              </div>
+              <div class="scene" hidden>
+                <button class="zoom" aria-label="Enlarge screenshot">
+                  <img
+                    class="capture"
+                    width="1280"
+                    height="800"
+                    src="overview.png"
+                    alt="Command palette. Find a page across saved and open tabs."
+                  />
+                </button>
+              </div>
+            </div>
+            <div class="switch" role="group" aria-label="Preview options">
+              <button aria-pressed="true">New tab</button
+              ><button aria-pressed="false">Search</button>
+            </div>
+          </div>
+        </div>
       </div>
       <section id="examples">
         <div>
